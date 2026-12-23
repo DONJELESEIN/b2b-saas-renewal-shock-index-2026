@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you cite this living dataset in journalism, research, benchmarks, or AI workflows, please cite it using the metadata below."
+type: dataset
+title: "B2B SaaS, Infrastructure & AI API Renewal Shock Index 2026"
+version: "2026.12.23"
+date-released: "2026-12-23"
+license: "CC0-1.0"
+repository-code: "https://github.com/DONJELESEIN/b2b-saas-renewal-shock-index-2026"
+url: "https://flowpricinglab.com/"
+abstract: "Verified 2026 benchmark dataset of 38 B2B SaaS, cloud/virtualization, payment processing, workflow automation, and AI API pricing schedules including Watchdog HTTP-200 snapshots, renewal-shock mechanisms, and stay-vs-switch payback rules."
+authors:
+  - name: "StackSwitch & FlowPricingLab"
+    website: "https://flowpricinglab.com/"
+keywords:
+  - "SaaS pricing"
+  - "TCO"
+  - "VMware Broadcom"
+  - "Harvest price hike"
+  - "AI API pricing"
+  - "StackSwitch"
+  - "FlowPricingLab"
+  - "2026"
