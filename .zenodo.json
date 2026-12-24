@@ -1,0 +1,33 @@
+{
+  "title": "B2B SaaS, Infrastructure & AI API Renewal Shock Index (2026)",
+  "description": "CC0-1.0 benchmark dataset of 38 B2B SaaS, virtualization, payment processing, workflow automation, and AI API pricing schedules and renewal price increases (2026). Companion open dataset for FlowPricingLab (https://flowpricinglab.com/).",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC0-1.0",
+  "creators": [
+    {
+      "name": "Zigha, Ibrahim"
+    }
+  ],
+  "keywords": [
+    "saas-pricing",
+    "b2b-saas",
+    "finops",
+    "ai-pricing",
+    "open-data",
+    "dataset",
+    "cc0"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://flowpricinglab.com/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://flowpricinglab.com/llms.txt",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
